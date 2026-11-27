@@ -1,0 +1,9 @@
+{
+  "name": "CNC Data Collection Centre",
+  "short_name": "CNC Data",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#123b67",
+  "description": "Dynamic forms and nested data collection"
+}
